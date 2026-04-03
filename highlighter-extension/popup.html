@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Highlighter & Memo</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Highlighter & Memo</h1>
+    <button id="btn-clear-all" title="이 페이지의 하이라이트 전체 삭제">전체 삭제</button>
+  </header>
+
+  <div id="empty-state" class="hidden">
+    <p>이 페이지에 저장된 하이라이트가 없습니다.</p>
+  </div>
+
+  <ul id="highlight-list"></ul>
+
+  <script src="popup.js"></script>
+</body>
+</html>

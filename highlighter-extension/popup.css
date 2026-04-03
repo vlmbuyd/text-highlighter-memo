@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  color: #333;
+  width: 300px;
+  min-height: 80px;
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 1;
+}
+
+header h1 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#btn-clear-all {
+  font-size: 11px;
+  color: #E04040;
+  background: none;
+  border: 1px solid #E04040;
+  border-radius: 4px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+#btn-clear-all:hover {
+  background: #E04040;
+  color: #fff;
+}
+
+#empty-state {
+  padding: 24px 14px;
+  text-align: center;
+  color: #999;
+}
+
+#empty-state.hidden {
+  display: none;
+}
+
+#highlight-list {
+  list-style: none;
+  padding: 6px 0;
+}
+
+.hl-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.hl-item:last-child {
+  border-bottom: none;
+}
+
+.hl-badge {
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-top: 3px;
+}
+
+.hl-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.hl-text {
+  font-size: 13px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.hl-memo {
+  margin-top: 4px;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.hl-del-btn {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: #bbb;
+  font-size: 16px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0 2px;
+}
+
+.hl-del-btn:hover {
+  color: #E04040;
+}

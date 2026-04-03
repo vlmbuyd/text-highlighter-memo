@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Text Highlighter & Memo",
+  "version": "1.0",
+  "description": "웹 페이지에서 텍스트를 하이라이트하고 메모를 저장하세요.",
+  "permissions": ["storage", "activeTab", "tabs"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Highlighter & Memo"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
